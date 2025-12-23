@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Web UI Suite" parallel="none">
+    <test name="Wikipedia Web Tests">
+        <classes>
+            <class name="org.example.web.WikipediaWebTests"/>
+        </classes>
+    </test>
+</suite>
